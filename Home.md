@@ -1,8 +1,10 @@
 Input, Output, Feature Assignment
 
-[Input Output Worksheet 2](file:///C:/Users/student/Documents/Davinas%20Stuff/Input%20Output%20Worksheet%20Two.html)
+![Input Output Worksheet 2]
+(file:///C:/Users/student/Documents/Davinas%20Stuff/Input%20Output%20Worksheet%20Two.html)
 
-[Imput Output Worksheet One](file:///C:/Users/student/Documents/Davinas%20Stuff/Input%20Output%20Worksheet%20One.html)
+![Input Output Worksheet One]
+(file:///C:/Users/student/Documents/Davinas%20Stuff/Input%20Output%20Worksheet%20One.html)
 
 Image Assignment
 
